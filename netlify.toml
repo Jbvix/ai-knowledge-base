@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  # Para site estático simples servindo Markdown (ou adicione um gerador depois)
+
+[[redirects]]
+  from = "/"
+  to = "/00-Index.md"
+  status = 200
